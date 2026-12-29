@@ -2,9 +2,15 @@
 
 [English](README.md) · **[下载 Mac 壁纸 ZIP](https://github.com/aaronlee20220117-oss/periodic-table-wallpaper/releases/latest/download/Periodic-Table-Mac-Smooth.zip)** · [浏览器单文件版](https://github.com/aaronlee20220117-oss/periodic-table-wallpaper/releases/latest/download/Periodic-Table-Smooth.html) · [60 帧演示视频](https://github.com/aaronlee20220117-oss/periodic-table-wallpaper/releases/latest/download/Periodic-Table-Smooth-60fps.mp4)
 
-壁纸使用英文界面。118 个元素、电子层动画和属性数据均可离线使用。只有主动打开维基百科摘要时才会联网。
+## 为什么把这张壁纸移植到 Mac
+
+我在 Windows 上用 [A G 的元素周期表壁纸](https://steamcommunity.com/sharedfiles/filedetails/?id=1828698678) 时，最方便的是不用打开浏览器，直接在桌面上就能查元素。我也想在 Mac 上这样用，但 [Steam 上的 Wallpaper Engine 桌面版只支持 Windows](https://help.wallpaperengine.io/en/functionality/linuxmacos.html)。
+
+所以我把这张壁纸移植到了 macOS。现在用 [Open Wallpaper Engine](https://openwallpaperengine.app/)，就能在 Mac 桌面上保留原来的交互。鼠标移到元素上，格子会放大。点一下就能看到电子层分布，再点元素名称就能查看各项属性。
 
 ![鼠标从铁移到钴，钴在原位展开，显示电子层动画后收回](preview.gif)
+
+壁纸使用英文界面。118 个元素、电子层动画和属性数据均可离线使用。只有主动打开维基百科摘要时才会联网。
 
 ## 在 Mac 上安装
 

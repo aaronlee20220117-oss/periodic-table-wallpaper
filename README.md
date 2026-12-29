@@ -1,12 +1,18 @@
 # Periodic Table Wallpaper
 
-Explore 118 elements right on your Mac desktop. Hover over a tile to magnify it, click to watch its electron shells turn, then click its name to compare six properties.
+An interactive periodic table for your Mac desktop or browser, with 118 elements, animated electron shells and six properties to explore.
 
 **[Download the Mac wallpaper](https://github.com/aaronlee20220117-oss/periodic-table-wallpaper/releases/latest/download/Periodic-Table-Mac-Smooth.zip)** · [Standalone HTML](https://github.com/aaronlee20220117-oss/periodic-table-wallpaper/releases/latest/download/Periodic-Table-Smooth.html) · [60 fps video](https://github.com/aaronlee20220117-oss/periodic-table-wallpaper/releases/latest/download/Periodic-Table-Smooth-60fps.mp4) · [简体中文指南](README.zh-CN.md)
 
+## Why I brought this wallpaper to Mac
+
+On Windows, I could use [A G’s periodic table wallpaper](https://steamcommunity.com/sharedfiles/filedetails/?id=1828698678) to look up an element without leaving the desktop. I wanted to do the same on my Mac, but [Steam’s Wallpaper Engine desktop app only runs on Windows](https://help.wallpaperengine.io/en/functionality/linuxmacos.html).
+
+That’s why I adapted the wallpaper for [Open Wallpaper Engine](https://openwallpaperengine.app/) on macOS. You can hover over an element to enlarge it, click to see its electron shells, and click its name to explore its properties.
+
 ![The pointer moves from iron to cobalt. Cobalt expands in place to show its four electron shells, then returns to the grid.](preview.gif)
 
-The wallpaper runs locally in a browser or [Open Wallpaper Engine](https://openwallpaperengine.app/). The interface is in English. The table and animations work offline. Only the optional Wikipedia summary needs an internet connection.
+The interface is in English. The table and animations work offline. Only the optional Wikipedia summary needs an internet connection.
 
 ## Set it as your Mac wallpaper
 
