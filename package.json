@@ -1,0 +1,18 @@
+{
+  "name": "periodic-table-wallpaper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A web wallpaper for macOS with 118 interactive elements and animated electron shells.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node browser.test.mjs",
+    "demo": "node demo.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "sharp": "0.35.5"
+  }
+}

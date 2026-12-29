@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Periodic Table of Elements · Smooth</title>
+    <!-- Adapted from A G's Wallpaper Engine web wallpaper, Steam Workshop 1828698678. -->
+    <!-- The original MIT notice is included in LICENSE. -->
+    <link rel="stylesheet" href="wallpaper.css" />
+  </head>
+  <body>
+    <main id="table" aria-label="Periodic table">
+      <nav id="legend" aria-label="Element categories"></nav>
+      <div id="toolbar">
+        <button id="metric" aria-haspopup="true" aria-expanded="false" aria-controls="chooser">
+          <span></span>
+          <svg width="11" height="7" viewBox="0 0 12 7" fill="none" aria-hidden="true">
+            <path
+              d="m1 1 5 5 5-5"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+        <div id="chooser" hidden></div>
+      </div>
+      <span class="range" style="grid-area: 6/3; color: var(--lan)">57–71</span>
+      <span class="range" style="grid-area: 7/3; color: var(--act)">89–103</span>
+      <span class="join" aria-hidden="true"></span>
+      <div id="shade" aria-hidden="true"></div>
+    </main>
+    <output id="pointer-test" aria-live="off" hidden></output>
+    <output id="frame-test" aria-live="off" hidden></output>
+    <div id="curtain" hidden>
+      <article id="details" role="dialog" aria-modal="true" aria-labelledby="name">
+        <button id="close" aria-label="Close">
+          <svg
+            viewBox="0 0 20 20"
+            stroke="currentColor"
+            stroke-width="1.5"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path d="M4 4l12 12M4 16 16 4" />
+          </svg>
+        </button>
+        <section id="tile">
+          <span id="number"></span>
+          <div id="model" aria-hidden="true"></div>
+          <strong id="symbol"></strong>
+          <button id="name"></button>
+          <div id="shells"></div>
+        </section>
+        <section id="facts">
+          <h2></h2>
+          <dl></dl>
+          <button id="wiki" aria-expanded="false" aria-controls="extract"></button>
+        </section>
+        <section id="extract" hidden>
+          <p aria-live="polite"></p>
+          <a id="source" target="_blank" rel="noreferrer noopener"></a>
+        </section>
+      </article>
+    </div>
+    <script src="elements.js"></script>
+    <script src="wallpaper.js"></script>
+  </body>
+</html>

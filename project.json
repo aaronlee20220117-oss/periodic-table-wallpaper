@@ -1,0 +1,74 @@
+{
+  "file": "index.html",
+  "preview": "preview.jpg",
+  "title": "Periodic Table of Elements · Smooth",
+  "type": "web",
+  "description": "Hover to magnify an element. Click to expand it in place and see the electron shells. Click its name for more data. Adapted from A G’s web wallpaper (Steam Workshop 1828698678), based on Mike Golus’s Periodic Table.",
+  "general": {
+    "properties": {
+      "atomic_info": {
+        "order": 1,
+        "type": "combo",
+        "text": "Atomic data",
+        "value": "last",
+        "options": [
+          {
+            "label": "Last used",
+            "value": "last"
+          },
+          {
+            "label": "Atomic mass",
+            "value": "atomic_mass"
+          },
+          {
+            "label": "Discovery year",
+            "value": "discovery_year"
+          },
+          {
+            "label": "Crustal abundance",
+            "value": "earth_crust"
+          },
+          {
+            "label": "Electronegativity (Pauling)",
+            "value": "electronegativity_Pauling_scale"
+          },
+          {
+            "label": "Electron configuration",
+            "value": "electron_configuration"
+          },
+          {
+            "label": "First ionization energy",
+            "value": "ionization_energy"
+          }
+        ]
+      },
+      "background_color": {
+        "order": 2,
+        "type": "color",
+        "text": "Background",
+        "value": "0.062745 0.07451 0.094118"
+      },
+      "table_size": {
+        "order": 3,
+        "type": "slider",
+        "text": "Table size (%)",
+        "min": 65,
+        "max": 106,
+        "value": 100,
+        "step": 1
+      },
+      "pointer_test": {
+        "order": 4,
+        "type": "bool",
+        "text": "Show pointer test",
+        "value": false
+      },
+      "frame_test": {
+        "order": 5,
+        "type": "bool",
+        "text": "Show page FPS",
+        "value": false
+      }
+    }
+  }
+}
